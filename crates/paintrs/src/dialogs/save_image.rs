@@ -48,6 +48,7 @@ pub const FORMATS: &[FormatInfo] = &[
     format_info!("tga", "TGA", [".tga"], None, false),
     format_info!("jxr", "JPEG XR", [".jxr", ".wdp", ".wmp"], Some(90), false),
     format_info!("psd", "Photoshop", [".psd", ".psb"], None, true),
+    format_info!("svg", "SVG (traced layers)", [".svg"], None, true),
 ];
 pub const CHROMA_CHOICES: [&str; 4] = ["4:4:4", "4:4:0", "4:2:2", "4:2:0"];
 
@@ -1235,7 +1236,7 @@ mod tests {
             FORMATS.iter().map(|f| f.id).collect::<Vec<_>>(),
             [
                 "pdn", "png", "jpeg", "jxl", "avif", "webp", "dds", "heic", "tiff", "gif", "bmp",
-                "tga", "jxr", "psd"
+                "tga", "jxr", "psd", "svg"
             ]
         );
         assert_eq!(CHROMA_CHOICES, ["4:4:4", "4:4:0", "4:2:2", "4:2:0"]);

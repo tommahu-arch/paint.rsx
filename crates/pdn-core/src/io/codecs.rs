@@ -99,6 +99,8 @@ pub fn detect_format(file_name: &str, mime: Option<&str>, bytes: &[u8]) -> Optio
         Some("heic" | "heif") => Some("heic"),
         Some("jxr" | "wdp" | "wmp") => Some("jxr"),
         Some("psd" | "psb") => Some("psd"),
+        // Save only: there is no SVG decoder, so opening one reports an unsupported format.
+        Some("svg") => Some("svg"),
         _ => None,
     };
     let by_mime = || match mime?.to_ascii_lowercase().as_str() {
@@ -115,6 +117,7 @@ pub fn detect_format(file_name: &str, mime: Option<&str>, bytes: &[u8]) -> Optio
         "image/x-tga" => Some("tga"),
         "image/vnd.ms-photo" => Some("jxr"),
         "image/vnd.adobe.photoshop" | "image/x-photoshop" => Some("psd"),
+        "image/svg+xml" => Some("svg"),
         _ => None,
     };
     // Built-ins first, then a plugin FileType's extension (never shadows a built-in).

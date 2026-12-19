@@ -14,5 +14,6 @@ pub mod pdn;
 pub mod plugins;
 mod png;
 pub mod psd;
+pub mod svg;
 pub mod tga;
 mod tiff;

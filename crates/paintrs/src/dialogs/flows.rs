@@ -128,6 +128,10 @@ pub(super) fn encode_document(
     if format == "psd" {
         return pdn_core::io::psd::encode(&ws.document).map_err(|e| e.to_string());
     }
+    if format == "svg" {
+        return pdn_core::io::svg::encode(&ws.document, &Default::default())
+            .map_err(|e| e.to_string());
+    }
     let mut options = options.clone();
     options.dpi = ws.document.resolution;
     let image = ws
@@ -608,8 +612,8 @@ fn chosen_destination(
     } else {
         Value::Null
     };
-    // PDN and PSD have nothing to configure.
-    let config = !matches!(destination.format, "pdn" | "psd") && (save_as || old.options.is_null());
+    // PDN, PSD and SVG have nothing to configure.
+    let config = !matches!(destination.format, "pdn" | "psd" | "svg") && (save_as || old.options.is_null());
     let plan = Plan {
         id,
         destination,
