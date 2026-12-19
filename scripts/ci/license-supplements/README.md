@@ -74,3 +74,12 @@ Bundled libwebp's actual BSD `vendor/COPYING`, `vendor/AUTHORS` and other notice
 remain separate and byte-identical. The collector requires package-level license
 provenance independently of nested third-party terms and excludes implementation
 files such as `copying.rs`. Unknown omissions still reject packaging.
+
+## vtracer and flo_curves (SVG save)
+
+vtracer 1.0.0 and its dependency flo_curves 0.3.1 ship no license file in their published
+packages. vtracer's repository root has `LICENSE` (MIT) at the published commit, recorded as an
+exact original. flo_curves has no license file at its published commit; upstream added the
+standard Apache-2.0 `LICENSE` in a later commit (2021-01-10, not a direct child), recorded as
+later upstream-supplied terms with that provenance. No copyright holder or year is invented.
+visioncortex 0.9.3 ships its own LICENSE-MIT and LICENSE-APACHE.

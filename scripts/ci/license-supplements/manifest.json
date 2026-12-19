@@ -1939,6 +1939,69 @@
         }
       ],
       "category": "exact-original"
+    },
+    {
+      "repository": "https://github.com/visioncortex/vtracer",
+      "package_commit": "f045d9e93ad89cbd0339d998a5337d3c8d937a75",
+      "packages": [
+        {
+          "name": "vtracer",
+          "version": "1.0.0",
+          "license": "MIT OR Apache-2.0"
+        }
+      ],
+      "notices": [
+        {
+          "path": "LICENSE",
+          "bytes": 1058,
+          "git_blob_sha1": "f8fd70d24eba800637de70c368b989e2a763550a",
+          "url": "https://raw.githubusercontent.com/visioncortex/vtracer/f045d9e93ad89cbd0339d998a5337d3c8d937a75/LICENSE",
+          "file": "blobs/f8fd70d24eba800637de70c368b989e2a763550a.txt",
+          "sha256": "81ee739f355765c110fc89feff14ffffce829901f96ba811fd0b65a41a8636c7",
+          "role": "license-terms"
+        }
+      ],
+      "category": "exact-original",
+      "basis": "Original notice blob identified in this exact published package revision (repository root LICENSE, MIT; the published package ships no license file). The repository's Apache-2.0 text exists only under webapp/ and is not taken as this package's terms."
+    },
+    {
+      "repository": "https://github.com/Logicalshift/flo_curves",
+      "package_commit": "fccd933942532562557be2a61a706ebc0a1f1888",
+      "packages": [
+        {
+          "name": "flo_curves",
+          "version": "0.3.1",
+          "license": "Apache-2.0"
+        }
+      ],
+      "notices": [
+        {
+          "path": "LICENSE",
+          "bytes": 11358,
+          "git_blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "url": "https://raw.githubusercontent.com/Logicalshift/flo_curves/2c814eef2df34a9eb0dec694d196d2726bd140e4/LICENSE",
+          "file": "blobs/d645695673349e3947e8e5ae42332d0ac3164cd7.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "role": "license-terms"
+        }
+      ],
+      "category": "later-upstream-supplied-terms",
+      "basis": "Later upstream-supplied flo_curves terms. LICENSE was not shipped in the 0.3.1 release or present at its published commit; upstream added it later with the message \"Oops, didn't add the LICENSE file when this was split from FlowBetween: add it now.\" The text is the unmodified Apache-2.0 license with no copyright holder or year.",
+      "provenance": {
+        "parent_commit": "fccd933942532562557be2a61a706ebc0a1f1888",
+        "parent_date": "2019-12-29T14:35:23Z",
+        "child_commit": "2c814eef2df34a9eb0dec694d196d2726bd140e4",
+        "child_date": "2021-01-10T21:39:01Z",
+        "relationship": "later commit on the upstream default branch, not a direct child of the published commit",
+        "changed_files": [
+          {
+            "path": "LICENSE",
+            "before": null,
+            "after": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+          }
+        ],
+        "license_shipped_in_published_package": false
+      }
     }
   ]
 }
